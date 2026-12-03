@@ -75,7 +75,6 @@
                 { "cc": "in", "city": "Mumbai",         "ip": "185.67.126.88",      "cfg":["a","tmv_926","a"], "desc": "Performance",   "on": "gcc@26.10.11" }
             ],
             "serversBak": [
-                { "cc": "es", "city": "Madrid",         "ip": "85.90.217.42",       "cfg":["a","tmv_926","a"], "desc": "Fast", "on": "gcore,2U-10.13" },
                 {}
             ]
         }
