@@ -1,6 +1,6 @@
 {
     "ageM": 15,
-    "ver": 20261206,
+    "ver": 20261207,
     
     "l": [
         {
@@ -17,6 +17,7 @@
             ],
             "ips": [
                 { "cc": "de", "city": "Frankfurt",      "ip": "216.106.187.177",    "cfg": "ta_925", "desc": "High speed", "on": "6-3,2G@26.10.27，11.8" },
+                { "cc": "us", "city": "Ashburn",        "ip": "136.176.74.216",     "cfg": "ta_925", "desc": "High speed", "on": "3-18@26.12.6" },
                 { "cc": "us", "city": "New York",       "ip": "169.197.141.33",     "cfg": "ta_925", "desc": "High speed", "on": "8-12@26.10.28" },
                 { "cc": "us", "city": "Los Angeles",    "ip": "204.28.128.31",      "cfg": "ta_925", "desc": "High speed", "on": "1-16@26.11.20" },
                 { "cc": "us", "city": "Seattle",        "ip": "169.197.143.11",     "cfg": "ta_925", "desc": "High speed", "on": "1-2@26.12.3" },
