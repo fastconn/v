@@ -1,6 +1,6 @@
 {
     "ageM": 5,
-    "ver": 20261203,
+    "ver": 20261206,
     "shuffleWs": true,
     "cfgs": {
         "vmess": {
@@ -32,6 +32,7 @@
 
                 { "cc": "de", "city": "Frankfurt",      "ip": "216.106.187.60",     "cfg":["a","tl_926","a"], "desc": "High speed", "on": "8-1，2Gb@6.27" },
                 { "cc": "de", "city": "Frankfurt",      "ip": "136.176.66.54",      "cfg":["a","tl_1030","a"],"desc": "High speed", "on": "2-6@26.10.10" },
+                { "cc": "gb", "city": "London",         "ip": "66.163.117.247",     "cfg":["a","tl_926","a"], "desc": "High speed", "on": "6-1@26.12.6" },
                 { "cc": "ch", "city": "Zurich",         "ip": "136.176.75.4",       "cfg":["a","tl_926","a"], "desc": "High speed", "on": "5-3@26.10.19" }
             ],
             "serversBak": [
