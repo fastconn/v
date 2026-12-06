@@ -10,6 +10,8 @@
                 { "name": "Global", "desc": "Domain route", "domain": "avgobeat.org",   "cfg": "wsa_925", "on": "6.4-1055" },
                 { "name": "Global", "desc": "Domain route", "domain": "ranovs.org",     "cfg": "wsa_925", "on": "10.16" }
             ],
+            "ws2": [              
+            ],
             "ws-bak": [
                 { "name": "Global", "desc": "Domain route", "domain": "khasav.org",     "cfg": "wsa_925", "on": "3.10~1206" }
             ],
