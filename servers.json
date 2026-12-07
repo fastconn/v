@@ -1,6 +1,6 @@
 {
     "ageM": 5,
-    "ver": 20261203,
+    "ver": 20261207,
     "shuffleWs": true,
     "cfgs": {
         "ikev2": {
@@ -23,7 +23,7 @@
                 { "name": "Global-1", "domain": "aidrivercat.org",  "u": "0428ebb5-4a05-4658-a9b4-04cf6c110271", "desc": "Domain route", "on": "5.30-1600" }, 
                 { "name": "Global-2", "domain": "vspeedfast.org",   "u": "0428ebb5-4a05-4658-a9b4-04cf6c110271", "desc": "Domain route", "on": "26.4.23" },
                 { "name": "Global-3", "domain": "mygptagent.org",   "u": "0428ebb5-4a05-4658-a9b4-04cf6c110271", "desc": "Domain route", "on": "6.3-0830", "ccd":["CN"] },
-                { "name": "Global-3", "domain": "juanshou.site",    "u": "0428ebb5-4a05-4658-a9b4-04cf6c110271", "desc": "Domain route", "on": "26.11.23", "cce":["CN"] }
+                { "name": "Global-3", "domain": "juanshou.site",    "u": "0428ebb5-4a05-4658-a9b4-04cf6c110271", "desc": "Domain route", "on": "26.11.23", "cce":["CN"], "mmver": ["1.17"] }
             ],
             "ws3-bak": [
             ],
