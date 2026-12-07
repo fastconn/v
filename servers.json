@@ -12,7 +12,7 @@
         "vmess": {
             "a": { "u": "04621bae-ab36-11ec-b909-0242ac120002", "pt": 22324 },
             "tm_925":  { "u": "f146dd50-740d-48e9-a523-5fd916654c85", "pt": 22324 },
-            "tmv_926": { "u": "982128e1-6a7b-4ede-9950-2eb7a6806cfd", "pt": 22324 }
+            "mv_t926": { "u": "982128e1-6a7b-4ede-9950-2eb7a6806cfd", "pt": 22324 }
         }
     },
     "l": [
@@ -54,27 +54,28 @@
                 { "name": "VIP-1", "domain": "juanshou.site",   "u": "028a2bb0-d538-4d67-b0f3-740793bf1d11", "desc": "Domain route",    "on": "26.10.22" }
             ], 
             "servers": [
-                { "cc": "us", "city": "New York",       "ip": "167.17.69.82",       "cfg":["a","tmv_926","a"], "desc": "Performance",   "on": "1-6@26.11.15" },
-                { "cc": "us", "city": "Santa Clara",    "ip": "216.106.185.141",    "cfg":["a","tmv_926","a"], "desc": "Performance",   "on": "1-5@12.29" },
-                { "cc": "ca", "city": "Montreal",       "ip": "66.163.113.3",       "cfg":["a","tmv_926","a"], "desc": "Performance",   "on": "1-15@26.10.11" },
-                { "cc": "gb", "city": "London",         "ip": "66.163.117.63",      "cfg":["a","tmv_926","a"], "desc": "Performance",   "on": "1-9@26.3.13，10.11" },
+                { "cc": "us", "city": "New York",       "ip": "167.17.69.82",       "cfg":["a","mv_t926","a"], "desc": "Performance",   "on": "1-6@26.11.15" },
+                { "cc": "us", "city": "Santa Clara",    "ip": "216.106.185.141",    "cfg":["a","mv_t926","a"], "desc": "Performance",   "on": "1-5@12.29" },
+                { "cc": "ca", "city": "Montreal",       "ip": "66.163.113.3",       "cfg":["a","mv_t926","a"], "desc": "Performance",   "on": "1-15@26.10.11" },
+                { "cc": "gb", "city": "London",         "ip": "142.202.51.125",     "cfg":["a","mv_t926","a"], "desc": "Performance",   "on": "2-9@26.12.7" },
 
-                { "cc": "jp", "city": "Tokyo",          "ip": "85.234.83.253",      "cfg":["a","tmv_926","a"], "desc": "Performance",   "on": "gcc@26.11.25" },
-                { "cc": "sg", "city": "Singapore",      "ip": "81.28.13.162",       "cfg":["a","tmv_926","a"], "desc": "Performance",   "on": "gcc@26.9.27" },
-                { "cc": "hk", "city": "Hong Kong",      "ip": "91.199.84.134",      "cfg":["a","tmv_926","a"], "desc": "Performance",   "on": "gcc@26.10.11" },
-                { "cc": "tr", "city": "Istanbul",       "ip": "93.114.98.202",      "cfg":["a","tmv_926","a"], "desc": "Performance",   "on": "gcc@26.10.02" },
+                { "cc": "jp", "city": "Tokyo",          "ip": "85.234.83.253",      "cfg":["a","mv_t926","a"], "desc": "Performance",   "on": "gcc@26.11.25" },
+                { "cc": "sg", "city": "Singapore",      "ip": "81.28.13.162",       "cfg":["a","mv_t926","a"], "desc": "Performance",   "on": "gcc@26.9.27" },
+                { "cc": "hk", "city": "Hong Kong",      "ip": "91.199.84.134",      "cfg":["a","mv_t926","a"], "desc": "Performance",   "on": "gcc@26.10.11" },
+                { "cc": "tr", "city": "Istanbul",       "ip": "93.114.98.202",      "cfg":["a","mv_t926","a"], "desc": "Performance",   "on": "gcc@26.10.02" },
 
-                { "cc": "de", "city": "Frankfurt",      "ip": "170.101.111.178",    "cfg":["a","tmv_926","a"], "desc": "Fast", "on": "vps730@26.10.23" },
-                { "cc": "us", "city": "Los Angeles",    "ip": "216.152.152.56",     "cfg":["a","tmv_926","a"], "desc": "Fast", "on": "vps276，8T@26.10.13" },
+                { "cc": "de", "city": "Frankfurt",      "ip": "170.101.111.178",    "cfg":["a","mv_t926","a"], "desc": "Fast", "on": "vps730@26.10.23" },
+                { "cc": "us", "city": "Los Angeles",    "ip": "216.152.152.56",     "cfg":["a","mv_t926","a"], "desc": "Fast", "on": "vps276，8T@26.10.13" },
 
-                { "cc": "it", "city": "Milan",          "ip": "89.41.172.85",       "cfg":["a","tmv_926","a"], "desc": "Fast", "on": "gcore,2U-26.9.18" },
-                { "cc": "fr", "city": "Paris",          "ip": "45.80.215.8",        "cfg":["a","tmv_926","a"], "desc": "Fast", "on": "gcore,4U4G-26.9.18" },
+                { "cc": "it", "city": "Milan",          "ip": "89.41.172.85",       "cfg":["a","mv_t926","a"], "desc": "Fast", "on": "gcore,2U-26.9.18" },
+                { "cc": "fr", "city": "Paris",          "ip": "45.80.215.8",        "cfg":["a","mv_t926","a"], "desc": "Fast", "on": "gcore,4U4G-26.9.18" },
                 
-                { "cc": "br", "city": "São Paulo",      "ip": "78.111.102.242",     "cfg":["a","tmv_926","a"], "desc": "Performance",   "on": "gcc@26.10.11" },
-                { "cc": "au", "city": "Sydney",         "ip": "82.117.225.12",      "cfg":["a","tmv_926","a"], "desc": "Performance",   "on": "gcc@26.10.7" },
-                { "cc": "in", "city": "Mumbai",         "ip": "185.67.126.88",      "cfg":["a","tmv_926","a"], "desc": "Performance",   "on": "gcc@26.10.11" }
+                { "cc": "br", "city": "São Paulo",      "ip": "78.111.102.242",     "cfg":["a","mv_t926","a"], "desc": "Performance",   "on": "gcc@26.10.11" },
+                { "cc": "au", "city": "Sydney",         "ip": "82.117.225.12",      "cfg":["a","mv_t926","a"], "desc": "Performance",   "on": "gcc@26.10.7" },
+                { "cc": "in", "city": "Mumbai",         "ip": "185.67.126.88",      "cfg":["a","mv_t926","a"], "desc": "Performance",   "on": "gcc@26.10.11" }
             ],
             "serversBak": [
+                { "cc": "gb", "city": "London",         "ip": "66.163.117.63",      "cfg":["a","mv_t926","a"], "desc": "Performance",   "on": "1-9@26.3.13，10.11" },
                 {}
             ]
         }
