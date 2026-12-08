@@ -1,6 +1,6 @@
 {
     "ageM": 5,
-    "ver": 20261207,
+    "ver": 20261208,
     "shuffleWs": true,
     "cfgs": {
         "ikev2": {
@@ -55,7 +55,7 @@
             ], 
             "servers": [
                 { "cc": "us", "city": "New York",       "ip": "167.17.69.82",       "cfg":["a","mv_t926","a"], "desc": "Performance",   "on": "1-6@26.11.15" },
-                { "cc": "us", "city": "Santa Clara",    "ip": "216.106.185.141",    "cfg":["a","mv_t926","a"], "desc": "Performance",   "on": "1-5@12.29" },
+                { "cc": "us", "city": "Santa Clara",    "ip": "167.88.61.178",      "cfg":["a","mv_t926","a"], "desc": "Performance",   "on": "1-4@26.12.8" },
                 { "cc": "ca", "city": "Montreal",       "ip": "66.163.113.3",       "cfg":["a","mv_t926","a"], "desc": "Performance",   "on": "1-15@26.10.11" },
                 { "cc": "gb", "city": "London",         "ip": "142.202.51.125",     "cfg":["a","mv_t926","a"], "desc": "Performance",   "on": "2-9@26.12.7" },
 
@@ -75,6 +75,7 @@
                 { "cc": "in", "city": "Mumbai",         "ip": "185.67.126.88",      "cfg":["a","mv_t926","a"], "desc": "Performance",   "on": "gcc@26.10.11" }
             ],
             "serversBak": [
+                { "cc": "us", "city": "Santa Clara",    "ip": "216.106.185.141",    "cfg":["a","mv_t926","a"], "desc": "Performance",   "on": "1-5@12.29" },
                 { "cc": "gb", "city": "London",         "ip": "66.163.117.63",      "cfg":["a","mv_t926","a"], "desc": "Performance",   "on": "1-9@26.3.13，10.11" },
                 {}
             ]
