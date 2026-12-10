@@ -1,143 +1,183 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T21:40:09.000Z",
+  "updated_at": "2026-12-10T21:55:10.000Z",
   "stale_after_sec": 300,
   "index": {
     "158.51.123.42": {
-      "busy": 3,
-      "asOf": 60
+      "busy": 2,
+      "asOf": 62
     },
     "158.51.123.202": {
-      "busy": 3,
-      "asOf": 60
+      "busy": 2,
+      "asOf": 62
     },
     "158.51.123.34": {
-      "busy": 3,
-      "asOf": 60
+      "busy": 2,
+      "asOf": 62
     },
     "avgobeat.org": {
       "busy": 1,
-      "asOf": 29
+      "asOf": 32
     },
     "khasav.org": {
-      "busy": 3,
-      "asOf": 60
+      "busy": 2,
+      "asOf": 62
     },
     "216.106.187.60": {
       "busy": 1,
-      "asOf": 59
+      "asOf": 62
     },
     "216.106.187.170": {
       "busy": 1,
-      "asOf": 59
+      "asOf": 62
     },
     "oyskha.org": {
       "busy": 0,
-      "asOf": 59
+      "asOf": 63
     },
     "167.88.62.124": {
       "busy": 0,
-      "asOf": 59
+      "asOf": 63
     },
     "167.88.62.92": {
       "busy": 0,
-      "asOf": 59
+      "asOf": 63
     },
     "167.88.62.48": {
       "busy": 0,
-      "asOf": 59
+      "asOf": 63
     },
     "layang.org": {
       "busy": 0,
-      "asOf": 59
+      "asOf": 63
     },
     "pahobac.org": {
       "busy": 0,
-      "asOf": 59
+      "asOf": 63
     },
     "66.163.113.176": {
       "busy": 0,
-      "asOf": 56
+      "asOf": 59
     },
     "193.108.117.54": {
       "busy": 0,
-      "asOf": 56
+      "asOf": 58
     },
     "193.108.117.82": {
       "busy": 0,
-      "asOf": 56
+      "asOf": 58
     },
     "193.108.117.146": {
       "busy": 0,
-      "asOf": 56
+      "asOf": 58
     },
     "mygptagent.org": {
       "busy": 1,
-      "asOf": 39
+      "asOf": 42
     },
     "vspeedfast.org": {
       "busy": 0,
-      "asOf": 56
+      "asOf": 58
     },
     "66.163.117.58": {
       "busy": 0,
-      "asOf": 53
+      "asOf": 56
     },
     "66.163.117.63": {
       "busy": 0,
-      "asOf": 53
+      "asOf": 56
     },
     "66.163.117.65": {
       "busy": 0,
-      "asOf": 53
+      "asOf": 56
     },
     "aksai.org": {
       "busy": 0,
-      "asOf": 53
+      "asOf": 56
     },
     "kentspark.org": {
       "busy": 0,
-      "asOf": 53
+      "asOf": 56
     },
     "89.41.172.85": {
       "busy": 0,
-      "asOf": 0
+      "asOf": 57
     },
     "45.80.215.8": {
       "busy": 0,
-      "asOf": 53
+      "asOf": 2
     },
     "216.106.185.141": {
       "busy": 3,
-      "asOf": 51
+      "asOf": 53
     },
     "216.106.185.158": {
       "busy": 3,
-      "asOf": 51
+      "asOf": 53
+    },
+    "216.106.176.41": {
+      "busy": 2,
+      "asOf": 7
+    },
+    "216.106.176.117": {
+      "busy": 2,
+      "asOf": 7
+    },
+    "dylym.org": {
+      "busy": 2,
+      "asOf": 7
     },
     "38.75.136.197": {
       "busy": 1,
-      "asOf": 39
+      "asOf": 42
     },
     "38.75.137.31": {
       "busy": 1,
-      "asOf": 39
+      "asOf": 42
     },
     "juanshou.site": {
       "busy": 1,
-      "asOf": 39
+      "asOf": 42
     },
     "216.106.187.177": {
       "busy": 1,
-      "asOf": 29
+      "asOf": 32
     },
     "216.106.187.137": {
       "busy": 1,
-      "asOf": 29
+      "asOf": 32
     },
     "216.106.187.96": {
       "busy": 1,
-      "asOf": 29
+      "asOf": 32
+    },
+    "139.64.167.55": {
+      "busy": 2,
+      "asOf": 0
+    },
+    "139.64.167.101": {
+      "busy": 2,
+      "asOf": 0
+    },
+    "136.176.74.216": {
+      "busy": 3,
+      "asOf": 9
+    },
+    "136.176.74.27": {
+      "busy": 3,
+      "asOf": 9
+    },
+    "ranovs.org": {
+      "busy": 3,
+      "asOf": 9
+    },
+    "38.91.102.65": {
+      "busy": 1,
+      "asOf": 2
+    },
+    "134.195.197.249": {
+      "busy": 0,
+      "asOf": 0
     }
   }
 }
